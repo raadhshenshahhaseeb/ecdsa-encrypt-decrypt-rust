@@ -1,0 +1,24 @@
+[package]
+name = "cryptic"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# AEAD
+aes-gcm = "0.10"
+
+# Curves (ECDSA + PublicKey + SecretKey)
+k256 = { version = "0.13", features = ["ecdsa"] }
+p256 = { version = "0.13", features = ["ecdsa"] }
+p384 = { version = "0.13", features = ["ecdsa"] }
+
+# ECDH + rand_core re-export
+elliptic-curve = { version = "0.13", features = ["ecdh"] }
+
+# Hashing / utils
+sha2 = "0.10"
+hex = "0.4"
+generic-array = "0.14"
+
+# Prehash traits
+signature = "2.2"
